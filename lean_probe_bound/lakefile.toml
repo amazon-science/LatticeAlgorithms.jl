@@ -1,0 +1,9 @@
+name = "ProbeBound"
+defaultTargets = ["ProbeBound"]
+# Pinned Mathlib: tag v4.36.0. Do not float the pin; the certificate is checked against this exact revision.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+[[lean_lib]]
+name = "ProbeBound"
